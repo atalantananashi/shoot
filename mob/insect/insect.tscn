@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bofow6bkbvbar"]
+
+[ext_resource type="PackedScene" uid="uid://khsctn1w0b37" path="res://mob/insect/insect_model.tscn" id="1_mic7y"]
+[ext_resource type="Script" uid="uid://3lkgn1fmx2c7" path="res://mob/insect/insect.gd" id="1_r27iq"]
+[ext_resource type="AudioStream" uid="uid://dqqdgusa6m5qw" path="res://mob/mob_take_damage.wav" id="2_hurt"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g4v7s"]
+radius = 1.5
+height = 4.2
+
+[node name="insect" type="RigidBody3D" unique_id=1562245228]
+collision_layer = 2
+axis_lock_angular_x = true
+axis_lock_angular_y = true
+axis_lock_angular_z = true
+contact_monitor = true
+max_contacts_reported = 4
+script = ExtResource("1_r27iq")
+
+[node name="Insect_model" parent="." unique_id=1837405810 instance=ExtResource("1_mic7y")]
+unique_name_in_owner = true
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=867518873]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1, 0)
+shape = SubResource("CapsuleShape3D_g4v7s")
+
+[node name="HurtSound" type="AudioStreamPlayer3D" parent="." unique_id=545414357]
+stream = ExtResource("2_hurt")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+path_desired_distance = 2.0
+target_desired_distance = 2.0
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dgnuvv07b5kuk"]
+
+[ext_resource type="Texture2D" uid="uid://dxpkir6tdn104" path="res://level/checkboard.png" id="1_lwvch"]
+
+[resource]
+albedo_color = Color(0, 0, 0, 1)
+albedo_texture = ExtResource("1_lwvch")
+uv1_scale = Vector3(5, 5, 5)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 1.0000005

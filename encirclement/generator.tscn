@@ -1,0 +1,168 @@
+[gd_scene format=3 uid="uid://cp10r7mb2qhda"]
+
+[ext_resource type="Script" uid="uid://btj8t3npnc2j" path="res://encirclement/generator.gd" id="1_k6sox"]
+[ext_resource type="PackedScene" uid="uid://ce05i7vg73lbv" path="res://mob/spawner/scifi_generator.glb" id="1_yybav"]
+[ext_resource type="Texture2D" uid="uid://bwfvbutt77gyb" path="res://mob/spawner/scifi_generator_3.png" id="3_v8oxa"]
+[ext_resource type="Texture2D" uid="uid://bq1gn1ytpcbo5" path="res://mob/spawner/scifi_generator_4.png" id="4_falek"]
+[ext_resource type="Texture2D" uid="uid://ccanp0s7xii0m" path="res://mob/spawner/scifi_generator_5.png" id="5_2ckvu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tjihn"]
+resource_name = "material_1"
+cull_mode = 2
+albedo_color = Color(0, 1, 0, 1)
+albedo_texture = ExtResource("3_v8oxa")
+metallic = 1.0
+metallic_texture = ExtResource("4_falek")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("4_falek")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("5_2ckvu")
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="Animation" id="Animation_r36sx"]
+resource_name = "Hit"
+length = 0.96666664
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sketchfab_Scene/Sketchfab_model/aadf36a4a75c48869c97c9cd5ef3ff75_fbx/RootNode/1_001/1_001_G_0:surface_material_override/0:albedo_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.26666668, 0.4, 0.56666666, 0.76666665, 0.93333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(0, 1, 0, 1), Color(1, 1, 1, 1), Color(0, 1, 0, 1), Color(1, 1, 1, 1), Color(0, 1, 0, 1), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_2ckvu"]
+resource_name = "Idle"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sketchfab_Scene/Sketchfab_model/aadf36a4a75c48869c97c9cd5ef3ff75_fbx/RootNode/1_001/1_001_G_0:surface_material_override/0:albedo_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_v83aa"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sketchfab_Scene/Sketchfab_model/aadf36a4a75c48869c97c9cd5ef3ff75_fbx/RootNode/1_001/1_001_G_0:surface_material_override/0:albedo_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 1, 0, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_k6sox"]
+_data = {
+&"Hit": SubResource("Animation_r36sx"),
+&"Idle": SubResource("Animation_2ckvu"),
+&"RESET": SubResource("Animation_v83aa")
+}
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_v8oxa"]
+animation = &"Hit"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_falek"]
+animation = &"Idle"
+
+[sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_2ckvu"]
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_v8oxa"]
+graph_offset = Vector2(-486.0714, 71.69922)
+nodes/output/position = Vector2(1360, 240)
+nodes/Animation/node = SubResource("AnimationNodeAnimation_falek")
+nodes/Animation/position = Vector2(752.9135, 244.47545)
+nodes/OneShot/node = SubResource("AnimationNodeOneShot_2ckvu")
+nodes/OneShot/position = Vector2(1002.7036, 235.61765)
+"nodes/Animation 2/node" = SubResource("AnimationNodeAnimation_v8oxa")
+"nodes/Animation 2/position" = Vector2(760, 440)
+node_connections = [&"output", 0, &"OneShot", &"OneShot", 0, &"Animation", &"OneShot", 1, &"Animation 2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yf5fn"]
+size = Vector3(23, 23, 61)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_arrow"]
+albedo_color = Color(0.2, 1, 0.4, 1)
+emission_enabled = true
+emission = Color(0.1, 1, 0.35, 1)
+emission_energy_multiplier = 3.0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_arrow_head"]
+material = SubResource("StandardMaterial3D_arrow")
+top_radius = 4.5
+bottom_radius = 0.0
+height = 8.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_arrow_stem"]
+material = SubResource("StandardMaterial3D_arrow")
+size = Vector3(2.6, 8.0, 2.6)
+
+[node name="Generator" type="RigidBody3D" unique_id=1578262360]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_k6sox")
+
+[node name="Sketchfab_Scene" parent="." unique_id=661548126 instance=ExtResource("1_yybav")]
+unique_name_in_owner = true
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0, 0)
+
+[node name="Sketchfab_model" parent="Sketchfab_Scene" index="0" unique_id=942286828]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+
+[node name="aadf36a4a75c48869c97c9cd5ef3ff75_fbx" parent="Sketchfab_Scene/Sketchfab_model" index="0" unique_id=7185821]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
+
+[node name="1_001" parent="Sketchfab_Scene/Sketchfab_model/aadf36a4a75c48869c97c9cd5ef3ff75_fbx/RootNode" parent_id_path=PackedInt32Array(661548126, 406990857) index="0" unique_id=1964519422]
+transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, 0, 0, 0)
+
+[node name="1_001_G_0" parent="Sketchfab_Scene/Sketchfab_model/aadf36a4a75c48869c97c9cd5ef3ff75_fbx/RootNode/1_001" index="1" unique_id=981918483]
+surface_material_override/0 = SubResource("StandardMaterial3D_tjihn")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sketchfab_Scene" unique_id=1683464111]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_k6sox")
+autoplay = &"Idle"
+
+[node name="AnimationTree" type="AnimationTree" parent="Sketchfab_Scene" unique_id=2069427922]
+unique_name_in_owner = true
+root_node = NodePath("%Sketchfab_Scene/..")
+tree_root = SubResource("AnimationNodeBlendTree_v8oxa")
+anim_player = NodePath("../AnimationPlayer")
+parameters/OneShot/active = false
+parameters/OneShot/internal_active = false
+parameters/OneShot/request = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1631399101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1, 0)
+shape = SubResource("BoxShape3D_yf5fn")
+
+[node name="ArrowBeacon" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 32, 0)
+
+[node name="ArrowHead" type="MeshInstance3D" parent="ArrowBeacon"]
+mesh = SubResource("CylinderMesh_arrow_head")
+
+[node name="ArrowStem" type="MeshInstance3D" parent="ArrowBeacon"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
+mesh = SubResource("BoxMesh_arrow_stem")
+
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
+[connection signal="body_shape_entered" from="." to="." method="_on_body_shape_entered"]
+
+[editable path="Sketchfab_Scene"]

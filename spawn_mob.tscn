@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://co80274xkwxvd"]
+
+[ext_resource type="Script" uid="uid://ce4d1shggajwt" path="res://spawn_mob.gd" id="1_oqafh"]
+[ext_resource type="PackedScene" uid="uid://d1dknoenc5ihy" path="res://mob/bat/mob.tscn" id="2_ibtmj"]
+
+[node name="SpawnMob" type="Node3D" unique_id=250833778]
+script = ExtResource("1_oqafh")
+mob_packed = ExtResource("2_ibtmj")
+
+[node name="Marker3D" type="Marker3D" parent="." unique_id=1167357340]
