@@ -1,0 +1,392 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://chpl0dg1y4nrx"
+path="res://.godot/imported/terem-col.glb-5d0a78f1e0bf27680b66305a7bb28125.scn"
+
+[deps]
+
+source_file="res://assets/models/map/terem-col.glb"
+dest_files=["res://.godot/imported/terem-col.glb-5d0a78f1e0bf27680b66305a7bb28125.scn"]
+
+[params]
+
+nodes/root_type="StaticBody3D"
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+mesh_library/create_categories_from_hierarchy=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=60.0
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=true
+import_script/path=""
+materials/extract=0
+materials/extract_format=2
+materials/extract_path=""
+_subresources={
+"nodes": {
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/Cloner/Cloner_Brevna_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/Cloner_2/Cloner_2__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/Cloner_2/Cloner_2_dark_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/Cone_1/Cone_1__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/Cube_1/Cube_1_RED_4": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/Cube_1/Cube_1__4": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/Cube_2/Cube_2_SNOW_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/Cube_2/Cube_2__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/Cube_4/Cube_4__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/Cube_49_Instance/Cube_49_Instance__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/Plane_1/Plane_1_WHITE_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/Plane_1/Plane_1__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/Sweep_1/Sweep_1_SNOW_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/Sweep_1/Sweep_1__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/___/_____0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��_����������_1/��_����������_1__0": {
+"generate/physics": true,
+"physics/shape_type": 3
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/Cube_1_3/Cube_1_3_RED_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/Cube_1_3/Cube_1_3_WHITE_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/Cube_1_3/Cube_1_3_YELLOW_JUST_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/������_������/������_������_FUNDAMENT_3": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/������_������/������_������_YELLOW_2": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/��������_��������/��������_��������_WHITE_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/����������2/����������_GREEN_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/����������3/����������_WHITE_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/����������_Instance/����������_Instance__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/����������_����������/����������_����������_dark_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/������������7/������������_RED_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/��������������6/Cube_1_2/Cube_1_2_WHITE_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/��������������6/Extrude_1/Extrude_1_GREEN_4": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/��������������6/Extrude_1/Extrude_1_WHITE_4": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/��������������6/Extrude_1/Extrude_1_YELLOW_3": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/��������������6/Extrude_1/Extrude_1_YELLOW_JUST_4": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/��������������6/��������_��������������/��������_��������������_RED_1": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/��������������6/��������_��������������/��������_��������������_YELLOW_1": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/��������������7/��������������_RED_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/��������������8/��������������_FUNDAMENT_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/��������������8/��������������_SNOW_03": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/����������������3/����������������_YELLOW_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/������������������_12/������������������_1_RED_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/������������������_12/������������������_1_YELLOW_JUST_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������/����������������������_����������_1/����������������������_����������_1_YELLOW_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������_����������������/������_����������������_SNOW_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/����������_1/����������_1__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/����������_12/����������_1__22": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/����������_13/����������_1_kust_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/����������_14/����������_1__02": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/����������_2/����������_2__7": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������/������������_GRAY_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������/������������_SNOW_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������3/������������__02": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������4/������������_GRAY_02": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������4/������������__03": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������5/������������__04": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������6/Cylinder_3/Cylinder_3_SNOW_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������6/Cylinder_3/Cylinder_3_dark_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������6/herniio/herniio__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������6/����������/����������_BLUE LIGHT_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������6/����������_22/����������_2_BLUE LIGHT2_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������6/������������_22/������������_2_HERNIA_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������6/������������_22/������������_2_SNOW_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������6/������������_22/������������_2__02": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������6/������������������_1/������������������_1_SNOW_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������6/������������������_1/������������������_1_dark_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/������������_2/������������_2__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��������������/Cube/Cube_pnl_off_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��������������/������������2/������������__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��������������/��������������2/��������������_pnl_on_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��������������3/��������������__2": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��������������4/��������������_SNOW_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��������������5/��������������_DARK_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��������������5/��������������_SNOW_02": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��������������_1/��������������_1_DARK_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��������������_12/��������������_1__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��������������_2/��������������_2_DARK_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��������������_2/��������������_2_SNOW_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��������������_2/��������������_2__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/����������������/Polygon_0/Polygon_0_snejinka_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/����������������2/����������������_SNOW_1": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/����������������2/����������������_dark_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/����������������4/Maple_tree/Forester_Tree/Forester_Tree_DARK_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/����������������4/����������4/����������_flat_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/����������������4/������������8/������������_DISPL_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/����������������4/��������������9/��������������_SNOW_04": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/����������������_����������/����������������_����������__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��������������������/��������������������_PROVODA_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/fba9153a7d32417e8254bf27e70aae45_fbx/Object_2/RootNode/��������������������2/��������������������__0": {
+"generate/physics": true,
+"physics/shape_type": 2
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1

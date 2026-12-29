@@ -13,7 +13,7 @@ config_version=5
 config/name="shoot"
 run/main_scene="uid://dh4iwi0iyq7jh"
 config/features=PackedStringArray("4.8", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="res://assets/ui/icon.svg"
 
 [display]
 
@@ -26,10 +26,10 @@ window/stretch/aspect="expand"
 [file_customization]
 
 folder_colors={
-"res://encirclement/": "orange",
-"res://level/": "yellow",
-"res://mob/": "red",
-"res://player/": "green"
+"res://assets/": "orange",
+"res://resources/": "yellow",
+"res://scenes/": "red",
+"res://scripts/": "green"
 }
 
 [input]

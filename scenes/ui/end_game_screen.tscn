@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://co7psor3m46p4"]
+
+[ext_resource type="FontFile" uid="uid://bd3nn6xrrxd3d" path="res://assets/fonts/VMVKontrafakt-Regular.otf" id="1_eg3hn"]
+[ext_resource type="Script" uid="uid://d07ipest3tgp2" path="res://scripts/ui/end_game_screen.gd" id="1_ijwp0"]
+[ext_resource type="Texture2D" uid="uid://dct0pa3pwvol1" path="res://assets/ui/buttons/Button_Red_9Slides.png" id="2_qxwmb"]
+
+[node name="EndGameScreen" type="Control" unique_id=1599600512]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.0046259, 1)
+script = ExtResource("1_ijwp0")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2123835962]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -319.0
+offset_top = -130.0
+offset_right = 319.0
+offset_bottom = 130.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=931778206]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+theme_override_fonts/font = ExtResource("1_eg3hn")
+theme_override_font_sizes/font_size = 85
+text = "ПОРАЖЕНИЕ!"
+
+[node name="Restart" type="TextureButton" parent="." unique_id=175036126]
+layout_mode = 0
+offset_left = 559.4123
+offset_top = 536.0
+offset_right = 751.4123
+offset_bottom = 728.0
+scale = Vector2(1.851665, 0.491298)
+texture_normal = ExtResource("2_qxwmb")
+
+[node name="Label" type="Label" parent="Restart" unique_id=1508557991]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -29.341629
+offset_top = -18.653908
+offset_right = 54.65837
+offset_bottom = -5.653908
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.59322876, 2.7550793)
+theme_override_fonts/font = ExtResource("1_eg3hn")
+text = "Restart"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MainMenu" type="TextureButton" parent="." unique_id=431493022]
+layout_mode = 0
+offset_left = 977.4783
+offset_top = 536.0
+offset_right = 1169.4783
+offset_bottom = 728.0
+scale = Vector2(1.851665, 0.491298)
+texture_normal = ExtResource("2_qxwmb")
+
+[node name="Label2" type="Label" parent="MainMenu" unique_id=2074339398]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -40.092987
+offset_top = -18.653908
+offset_right = 67.90701
+offset_bottom = -5.653908
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.59322876, 2.7550793)
+theme_override_fonts/font = ExtResource("1_eg3hn")
+text = "Main Menu"
+horizontal_alignment = 1
+vertical_alignment = 1

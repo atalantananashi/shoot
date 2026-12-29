@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://drvjclsev7y3n"]
+
+[ext_resource type="Script" uid="uid://7tcoi365v25c" path="res://scripts/game/game.gd" id="1_xlg7c"]
+[ext_resource type="Material" uid="uid://dgnuvv07b5kuk" path="res://resources/materials/green.tres" id="1_xwcet"]
+[ext_resource type="PackedScene" uid="uid://bq8sqr4xsvr2l" path="res://scenes/player/player.tscn" id="2_p1ry8"]
+[ext_resource type="PackedScene" uid="uid://cp10r7mb2qhda" path="res://scenes/world/generator.tscn" id="4_qpk70"]
+[ext_resource type="Script" uid="uid://lub3bk1a3hac" path="res://scripts/spawning/enemy_spawner.gd" id="5_ll5lq"]
+[ext_resource type="PackedScene" uid="uid://bofow6bkbvbar" path="res://scenes/enemies/insect/insect.tscn" id="5_p1ry8"]
+[ext_resource type="PackedScene" uid="uid://co80274xkwxvd" path="res://scenes/spawning/enemy_spawn_point.tscn" id="6_17rxn"]
+[ext_resource type="PackedScene" uid="uid://chpl0dg1y4nrx" path="res://assets/models/map/terem-col.glb" id="7_qpk70"]
+[ext_resource type="PackedScene" path="res://scenes/spawning/lightning_spawner.tscn" id="8_light"]
+[ext_resource type="NavigationMesh" path="res://resources/navigation/game_navmesh.tres" id="9_navmesh"]
+
+[sub_resource type="Environment" id="Environment_g4v7s"]
+fog_enabled = true
+fog_light_color = Color(0, 0, 0, 1)
+fog_height = 0.5
+fog_height_density = 0.15
+
+[node name="game" type="Node3D" unique_id=1968539964]
+script = ExtResource("1_xlg7c")
+
+[node name="map" type="Node3D" parent="." unique_id=1150337632]
+
+[node name="Sketchfab_Scene" parent="map" unique_id=2122195182 instance=ExtResource("7_qpk70")]
+physics_interpolation_mode = 1
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 68, 6.9956093, 64)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="map/Sketchfab_Scene" unique_id=1440544441]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6652031, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="map/Sketchfab_Scene" unique_id=779725906]
+transform = Transform3D(-0.20380233, 0.031755812, -0.26185355, -0.17867368, -0.26004797, 0.10752608, -0.19403979, 0.20610121, 0.17601696, -10.000013, 4.333337, 3.999998)
+light_color = Color(0.654902, 0, 0, 1)
+light_energy = 0.466
+shadow_enabled = true
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="map" unique_id=172982193]
+transform = Transform3D(41.31586, 0, 0, 0, 9.959494, 0, 0, 0, 8.4267235, 34.69317, -9.899999, 63.296947)
+use_collision = true
+size = Vector3(5, 2, 17)
+material = ExtResource("1_xwcet")
+
+[node name="Player" parent="." unique_id=1416981373 instance=ExtResource("2_p1ry8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23, 4.2, 54)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=104484023]
+environment = SubResource("Environment_g4v7s")
+
+[node name="mob" type="Node3D" parent="." unique_id=1858652492]
+script = ExtResource("5_ll5lq")
+
+[node name="SpawnMob3" parent="mob" unique_id=250833778 instance=ExtResource("6_17rxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 4.5, 116)
+
+[node name="SpawnMob" parent="mob" unique_id=230077800 instance=ExtResource("6_17rxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 4.5, 25)
+
+[node name="SpawnMob2" parent="mob" unique_id=618663414 instance=ExtResource("6_17rxn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 79, 4.5, 10)
+
+[node name="Generator" parent="." unique_id=1578262360 instance=ExtResource("4_qpk70")]
+transform = Transform3D(0.49972218, -0.0032647331, -0.016341902, 0.003402234, 0.49997118, 0.004154921, 0.016313829, -0.00426381, 0.49971566, 141, 5, 100)
+freeze = true
+
+[node name="insect" parent="." unique_id=1562245228 instance=ExtResource("5_p1ry8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 6, 56)
+
+[node name="Timer" type="Timer" parent="." unique_id=1750079858]
+wait_time = 6.0
+autostart = true
+
+[node name="TimerGenerator" type="Timer" parent="." unique_id=90314589]
+wait_time = 2.5
+autostart = true
+
+[node name="SpawnLightning" parent="." instance=ExtResource("8_light")]
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+navigation_mesh = ExtResource("9_navmesh")
+
+[connection signal="timeout" from="Timer" to="mob" method="_on_timer_timeout"]
+[connection signal="timeout" from="TimerGenerator" to="Generator" method="_on_timer_generator_timeout"]
